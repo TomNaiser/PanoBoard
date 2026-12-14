@@ -6,6 +6,10 @@
 
 PanoBoard controls the pan and tilt axes of a motorised gigapixel panorama head. An Arduino Nano communicates with the control computer over Bluetooth and uses rotary encoders for PID position control of the modified RC servos.
 
+## [PanoBoard V6 project for KiCad 10](Panoboard6KiCAD/)
+
+The original board was designed for the classic Arduino Nano (ATmega328P). The goal of V6 was to adapt that board to the Arduino Nano R4. The redesign was also an experiment in using Codex to assist with the engineering work in KiCad 10, from revising the schematic to adapting the PCB layout.
+
 ## Arduino Nano R4 upgrade
 
 - **V4** originally used the classic Arduino Nano (ATmega328P). An existing V4 board was modified and successfully tested with the Nano R4.

@@ -1,0 +1,22 @@
+# KiCad local state, automatic backups and generated files
+*.kicad_prl
+*.lck
+*.kicad_lock
+*.bak
+*.tmp
+*.zip
+~*
+*~
+fp-info-cache
+*-backups/
+.history/
+archive/
+Vorschau/
+
+# Local configuration and credentials
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12

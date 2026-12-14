@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Panoboard6KiCAD")(type "KiCad")(uri "${KIPRJMOD}/Panoboard6KiCAD.kicad_sym")(options "")(descr "Projektlokale importierte Symbole"))
+)
