@@ -1,10 +1,13 @@
-# PanoBoard V5 — Arduino Nano R4 patch
+# PanoBoard — Arduino Nano R4 conversion notes
 
 [Back to PanoBoard](../README.md)
 
-This guide describes how to use an **Arduino Nano R4** instead of the original ATmega328P-based Nano on an existing PanoBoard V5 PCB.
+> [!WARNING]
+> **PanoBoard V6 has not yet been tested on physical hardware.** The Nano R4 upgrade was successfully tested on a modified **V4**. V5 was skipped for this upgrade. V6 uses the same circuit as the modified V4.
 
-The used signals retain their header positions, so this conversion does not require PCB trace cuts or wire patches. **The five resistor changes below are required before operating the board with the Nano R4.** The existing KiCad schematic and PCB files still describe the original assembly; this guide documents the rework rather than a revised PCB.
+These notes describe the changes from the classic ATmega328P-based Nano to the **Arduino Nano R4** using the **V5 KiCad design** as a reference. Component designators, footprints and routing details below refer to V5. Verify them against the schematic and layout of the board you are working on.
+
+In the V5 design, the signals in use retain their header positions, so the proposed conversion requires no PCB trace cuts or wire patches. **The five resistor changes below are required before operating a V5 board with the Nano R4.** The KiCad schematic and PCB files in this folder describe the original V5 assembly.
 
 ## Why migrate to the Nano R4?
 
@@ -166,7 +169,7 @@ Re-check PWM frequency, control-loop timing and PID behaviour after the port. Id
 
 This is a conversion guide, not a new electrical or mechanical acceptance test. Passing a firmware build alone does not validate GPIO currents, camera triggering or loaded motor behaviour.
 
-## Summary
+## Summary for the V5 reference design
 
 - No PCB trace cuts or wire patches for the used signal positions.
 - Replace **R1, R2, R8, R11 and R12: 220 Ω → 1 kΩ**.
